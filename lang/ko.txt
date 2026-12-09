@@ -1,0 +1,17 @@
+# FoglessFoothold - 한국어. AI 언어 모델 번역(최선을 다한 번역).
+
+en: Fogless Foothold is on
+tr: Fogless Foothold 사용 중
+
+en: No Dark Fog bases on your starting planet when the game starts.
+tr: 게임 시작 시 시작 행성에 다크 포그 기지가 없습니다.
+
+en: For the first {0:0.#} hours of game time, Dark Fog relays won't land on your starting planet unless a Holo Beacon summons them.
+tr: 게임 시간 처음 {0:0.#}시간 동안 다크 포그 릴레이는 홀로 비콘이 부르지 않는 한 시작 행성에 착륙하지 않습니다.
+
+en: Other planets and space attacks are unchanged.
+tr: 다른 행성과 우주 공격은 그대로입니다.
+
+en: To play without it, disable Fogless Foothold in your mod manager.
+tr: 모드 없이 플레이하려면 모드 관리자에서 Fogless Foothold를 끄세요.
+

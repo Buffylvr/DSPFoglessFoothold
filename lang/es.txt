@@ -1,0 +1,17 @@
+# FoglessFoothold - español. Traducido por un modelo de lenguaje de IA, lo mejor posible.
+
+en: Fogless Foothold is on
+tr: Fogless Foothold está activo
+
+en: No Dark Fog bases on your starting planet when the game starts.
+tr: No habrá bases de la Niebla Oscura en tu planeta inicial al empezar la partida.
+
+en: For the first {0:0.#} hours of game time, Dark Fog relays won't land on your starting planet unless a Holo Beacon summons them.
+tr: Durante las primeras {0:0.#} horas de juego, los relés de la Niebla Oscura no aterrizan en tu planeta inicial salvo que los llame una baliza holográfica.
+
+en: Other planets and space attacks are unchanged.
+tr: Los demás planetas y los ataques espaciales no cambian.
+
+en: To play without it, disable Fogless Foothold in your mod manager.
+tr: Para jugar sin él, desactiva Fogless Foothold en tu gestor de mods.
+

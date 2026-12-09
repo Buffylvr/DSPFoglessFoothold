@@ -1,0 +1,17 @@
+# FoglessFoothold - 日本語。AI 言語モデルによる翻訳（ベストエフォート）。
+
+en: Fogless Foothold is on
+tr: Fogless Foothold 有効
+
+en: No Dark Fog bases on your starting planet when the game starts.
+tr: ゲーム開始時、初期惑星にダークフォグの基地はありません。
+
+en: For the first {0:0.#} hours of game time, Dark Fog relays won't land on your starting planet unless a Holo Beacon summons them.
+tr: ゲーム時間の最初の {0:0.#} 時間、ダークフォグのリレーはホロビーコンで呼ばれない限り初期惑星に着陸しません。
+
+en: Other planets and space attacks are unchanged.
+tr: 他の惑星と宇宙からの攻撃は変わりません。
+
+en: To play without it, disable Fogless Foothold in your mod manager.
+tr: MOD なしで遊ぶには、MOD マネージャーで Fogless Foothold を無効にしてください。
+

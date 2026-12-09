@@ -1,0 +1,17 @@
+# FoglessFoothold - русский. Переведено языковой моделью ИИ, насколько возможно.
+
+en: Fogless Foothold is on
+tr: Fogless Foothold включён
+
+en: No Dark Fog bases on your starting planet when the game starts.
+tr: В начале игры на стартовой планете не будет баз Тёмного тумана.
+
+en: For the first {0:0.#} hours of game time, Dark Fog relays won't land on your starting planet unless a Holo Beacon summons them.
+tr: Первые {0:0.#} ч игрового времени ретрансляторы Тёмного тумана не садятся на стартовую планету, если их не вызовет голографический маяк.
+
+en: Other planets and space attacks are unchanged.
+tr: Другие планеты и атаки из космоса не меняются.
+
+en: To play without it, disable Fogless Foothold in your mod manager.
+tr: Чтобы играть без него, отключите Fogless Foothold в менеджере модов.
+

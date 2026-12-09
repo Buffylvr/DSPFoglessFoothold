@@ -1,0 +1,17 @@
+# FoglessFoothold - français. Traduit par un modèle de langage IA, au mieux.
+
+en: Fogless Foothold is on
+tr: Fogless Foothold est actif
+
+en: No Dark Fog bases on your starting planet when the game starts.
+tr: Aucune base de la Forêt Sombre sur votre planète de départ au début de la partie.
+
+en: For the first {0:0.#} hours of game time, Dark Fog relays won't land on your starting planet unless a Holo Beacon summons them.
+tr: Pendant les {0:0.#} premières heures de jeu, les relais de la Forêt Sombre ne se posent pas sur votre planète de départ, sauf s'ils sont appelés par une balise holographique.
+
+en: Other planets and space attacks are unchanged.
+tr: Les autres planètes et les attaques spatiales ne changent pas.
+
+en: To play without it, disable Fogless Foothold in your mod manager.
+tr: Pour jouer sans, désactivez Fogless Foothold dans votre gestionnaire de mods.
+

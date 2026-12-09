@@ -16,4 +16,4 @@ repository = "https://thunderstore.io"
 communities = ["dyson-sphere-program"]
 
 [publish.categories]
-dyson-sphere-program = ["tweaks", "quality-of-life"]
+dyson-sphere-program = ["quality-of-life"]

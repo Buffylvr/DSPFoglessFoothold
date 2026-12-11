@@ -15,3 +15,17 @@ tr: Les autres planètes et les attaques spatiales ne changent pas.
 en: To play without it, disable Fogless Foothold in your mod manager.
 tr: Pour jouer sans, désactivez Fogless Foothold dans votre gestionnaire de mods.
 
+en: Starting planet
+tr: Planète de départ
+
+en: Whole starting system
+tr: Tout le système de départ
+
+en: No Dark Fog bases on any planet in your starting system when the game starts. The space hives stay.
+tr: Au début de la partie, aucune base de la Forêt Sombre sur les planètes de votre système de départ. Les ruches spatiales restent.
+
+en: For the first {0:0.#} hours of game time, Dark Fog relays won't land on any planet in your starting system unless a Holo Beacon summons them.
+tr: Pendant les {0:0.#} premières heures de jeu, les relais de la Forêt Sombre ne se posent sur aucune planète de votre système de départ, sauf s'ils sont appelés par une balise holographique.
+
+en: Other star systems and space attacks are unchanged.
+tr: Les autres systèmes stellaires et les attaques spatiales ne changent pas.

@@ -15,3 +15,17 @@ tr: 他の惑星と宇宙からの攻撃は変わりません。
 en: To play without it, disable Fogless Foothold in your mod manager.
 tr: MOD なしで遊ぶには、MOD マネージャーで Fogless Foothold を無効にしてください。
 
+en: Starting planet
+tr: 初期惑星
+
+en: Whole starting system
+tr: 初期星系全体
+
+en: No Dark Fog bases on any planet in your starting system when the game starts. The space hives stay.
+tr: ゲーム開始時、初期星系のどの惑星にもダークフォグの基地はありません。宇宙の巣は残ります。
+
+en: For the first {0:0.#} hours of game time, Dark Fog relays won't land on any planet in your starting system unless a Holo Beacon summons them.
+tr: ゲーム時間の最初の {0:0.#} 時間、ダークフォグのリレーはホロビーコンで呼ばれない限り初期星系のどの惑星にも着陸しません。
+
+en: Other star systems and space attacks are unchanged.
+tr: 他の星系と宇宙からの攻撃は変わりません。

@@ -15,3 +15,17 @@ tr: Другие планеты и атаки из космоса не меня�
 en: To play without it, disable Fogless Foothold in your mod manager.
 tr: Чтобы играть без него, отключите Fogless Foothold в менеджере модов.
 
+en: Starting planet
+tr: Стартовая планета
+
+en: Whole starting system
+tr: Вся стартовая система
+
+en: No Dark Fog bases on any planet in your starting system when the game starts. The space hives stay.
+tr: В начале игры ни на одной планете стартовой системы нет баз Тёмного тумана. Космические ульи остаются.
+
+en: For the first {0:0.#} hours of game time, Dark Fog relays won't land on any planet in your starting system unless a Holo Beacon summons them.
+tr: Первые {0:0.#} ч игрового времени ретрансляторы Тёмного тумана не садятся ни на одну планету стартовой системы, если их не вызовет голографический маяк.
+
+en: Other star systems and space attacks are unchanged.
+tr: Другие звёздные системы и атаки из космоса не меняются.

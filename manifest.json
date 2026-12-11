@@ -1,8 +1,8 @@
 {
   "name": "FoglessFoothold",
-  "version_number": "1.0.0",
+  "version_number": "1.1.0",
   "website_url": "https://github.com/Buffylvr/DSPFoglessFoothold",
-  "description": "Play high Dark Fog settings without Dark Fog bases on your starting planet: no starting bases, and none land there for the first 2 hours unless you summon them with a Holo Beacon.",
+  "description": "Play high Dark Fog settings without Dark Fog bases on your starting planet (or whole starting system, your choice): no starting bases, and none land there for the first 2 hours unless you summon them with a Holo Beacon.",
   "dependencies": [
     "xiaoye97-BepInEx-5.4.17"
   ]

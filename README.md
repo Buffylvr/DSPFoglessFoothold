@@ -13,7 +13,15 @@ created, so you start with two or three bases beside you. With this mod:
 
 Space attacks on the starting planet are not changed.
 
-While the mod is loaded, the new-game screen shows a banner in the top right corner saying so and what it will do.
+**Choose what to protect** with the two buttons on the new-game banner (top right corner):
+
+- **Starting planet** (default): the rules above.
+- **Whole starting system**: no Dark Fog bases on any planet of your starting system when the game is created, and for
+  the first 2 hours relays don't land on any planet there (Holo Beacon summons still do). The space hives stay. Relays
+  only land in their own hive's system, so the home hives' relays wait in space and may land in quick succession
+  once the 2 hours are up.
+
+Your choice is remembered (config `Area`) and also applies when you load a game that is less than 2 hours old.
 
 The banner follows the game's language (all 8). Everything but English was written by an AI language model, best
 effort.

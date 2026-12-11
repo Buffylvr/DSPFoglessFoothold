@@ -15,3 +15,17 @@ tr: Andere Planeten und Angriffe aus dem All bleiben unverändert.
 en: To play without it, disable Fogless Foothold in your mod manager.
 tr: Um ohne zu spielen, deaktiviere Fogless Foothold in deinem Mod-Manager.
 
+en: Starting planet
+tr: Startplanet
+
+en: Whole starting system
+tr: Ganzes Startsystem
+
+en: No Dark Fog bases on any planet in your starting system when the game starts. The space hives stay.
+tr: Zu Spielbeginn gibt es auf keinem Planeten deines Startsystems Dunkelnebel-Basen. Die Weltraum-Nester bleiben.
+
+en: For the first {0:0.#} hours of game time, Dark Fog relays won't land on any planet in your starting system unless a Holo Beacon summons them.
+tr: In den ersten {0:0.#} Stunden Spielzeit landen keine Dunkelnebel-Relais auf einem Planeten deines Startsystems, außer ein Holo-Leuchtfeuer ruft sie.
+
+en: Other star systems and space attacks are unchanged.
+tr: Andere Sternsysteme und Angriffe aus dem All bleiben unverändert.

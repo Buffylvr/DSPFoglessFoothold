@@ -15,3 +15,17 @@ tr: Los demás planetas y los ataques espaciales no cambian.
 en: To play without it, disable Fogless Foothold in your mod manager.
 tr: Para jugar sin él, desactiva Fogless Foothold en tu gestor de mods.
 
+en: Starting planet
+tr: Planeta inicial
+
+en: Whole starting system
+tr: Todo el sistema inicial
+
+en: No Dark Fog bases on any planet in your starting system when the game starts. The space hives stay.
+tr: Al empezar la partida no hay bases de la Niebla Oscura en ningún planeta de tu sistema inicial. Las colmenas espaciales se mantienen.
+
+en: For the first {0:0.#} hours of game time, Dark Fog relays won't land on any planet in your starting system unless a Holo Beacon summons them.
+tr: Durante las primeras {0:0.#} horas de juego, los relés de la Niebla Oscura no aterrizan en ningún planeta de tu sistema inicial salvo que los llame una baliza holográfica.
+
+en: Other star systems and space attacks are unchanged.
+tr: Los demás sistemas estelares y los ataques espaciales no cambian.
